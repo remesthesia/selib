@@ -1,0 +1,13 @@
+<Project>
+    <PropertyGroup>
+        <ArtifactsPath>$(SolutionDir)\..\artifacts\</ArtifactsPath>
+        <LibsDir>$(SolutionDir)\..\libs\</LibsDir>
+
+        <ObjPath>$(ArtifactsPath)\obj\$(MSBuildProjectName)</ObjPath>
+        <BinPath>$(ArtifactsPath)\bin\$(MSBuildProjectName)</BinPath>
+        <DistPath>$(ArtifactsPath)\dist\$(MSBuildProjectName)</DistPath>
+
+        <BaseIntermediateOutputPath>$(ObjPath)</BaseIntermediateOutputPath>
+        <OutputPath>$(BinPath)</OutputPath>
+    </PropertyGroup>
+</Project>
